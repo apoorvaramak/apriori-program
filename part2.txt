@@ -1,0 +1,101 @@
+3103:Active Life
+1593:American (New)
+2416:American (Traditional)
+2271:Arts & Entertainment
+1716:Auto Repair
+4208:Automotive
+1115:Bakeries
+4328:Bars
+6583:Beauty & Spas
+1369:Breakfast & Brunch
+1774:Burgers
+1002:Cafes
+1629:Chinese
+2199:Coffee & Tea
+1195:Dentists
+1694:Doctors
+2975:Event Planning & Services
+3078:Fashion
+2851:Fast Food
+875:Financial Services
+1442:Fitness & Instruction
+9250:Food
+823:General Dentistry
+1424:Grocery
+2091:Hair Salons
+5121:Health & Medical
+1586:Home & Garden
+4785:Home Services
+1431:Hotels
+2495:Hotels & Travel
+1018:Ice Cream & Frozen Yogurt
+1848:Italian
+848:Japanese
+3468:Local Services
+2515:Mexican
+1667:Nail Salons
+5088:Nightlife
+870:Pet Services
+1497:Pets
+2657:Pizza
+1025:Professional Services
+874:Pubs
+1424:Real Estate
+25071:Restaurants
+2364:Sandwiches
+11233:Shopping
+1150:Specialty Food
+818:Sports Bars
+798:Sushi Bars
+1138:Women's Clothing
+1442:Fitness & Instruction;Active Life
+1593:American (New);Restaurants
+2416:American (Traditional);Restaurants
+1716:Auto Repair;Automotive
+1115:Bakeries;Food
+4328:Nightlife;Bars
+874:Pubs;Bars
+2423:Restaurants;Bars
+818:Bars;Sports Bars
+2091:Hair Salons;Beauty & Spas
+1667:Nail Salons;Beauty & Spas
+1369:Breakfast & Brunch;Restaurants
+774:Burgers;Fast Food
+1774:Burgers;Restaurants
+1002:Restaurants;Cafes
+1629:Chinese;Restaurants
+2199:Coffee & Tea;Food
+823:General Dentistry;Dentists
+1195:Dentists;Health & Medical
+1694:Doctors;Health & Medical
+1431:Event Planning & Services;Hotels
+1471:Event Planning & Services;Hotels & Travel
+3078:Fashion;Shopping
+1138:Women's Clothing;Fashion
+2851:Restaurants;Fast Food
+1424:Grocery;Food
+1018:Food;Ice Cream & Frozen Yogurt
+2101:Restaurants;Food
+1150:Specialty Food;Food
+823:General Dentistry;Health & Medical
+1586:Home & Garden;Shopping
+1424:Real Estate;Home Services
+1431:Hotels;Hotels & Travel
+1848:Restaurants;Italian
+848:Japanese;Restaurants
+2515:Restaurants;Mexican
+874:Nightlife;Pubs
+2533:Nightlife;Restaurants
+818:Nightlife;Sports Bars
+870:Pets;Pet Services
+2657:Pizza;Restaurants
+2364:Restaurants;Sandwiches
+798:Restaurants;Sushi Bars
+1138:Women's Clothing;Shopping
+874:Nightlife;Bars;Pubs
+2423:Nightlife;Restaurants;Bars
+818:Nightlife;Bars;Sports Bars
+774:Burgers;Restaurants;Fast Food
+823:General Dentistry;Dentists;Health & Medical
+1431:Event Planning & Services;Hotels;Hotels & Travel
+1138:Women's Clothing;Fashion;Shopping
